@@ -872,3 +872,69 @@ summary::before {
 details[open] summary::before {
     content: "▾";
 }
+
+
+/* ==================================================
+   Popup for Poster Images
+================================================== */
+
+.poster-popup {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(0, 0, 0, 0.7);
+  padding: 30px;
+}
+
+.poster-popup-content {
+  position: relative;
+
+  max-width: 90vw;
+  max-height: 90vh;
+}
+
+.poster-popup-content img {
+  display: block;
+
+  max-width: 90vw;
+  max-height: 90vh;
+
+  width: auto;
+  height: auto;
+
+  border-radius: 8px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+}
+
+.poster-close {
+  position: absolute;
+  top: -16px;
+  right: -16px;
+
+  width: 40px;
+  height: 40px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #fff;
+  color: #333;
+
+  font-size: 28px;
+  line-height: 40px;
+
+  cursor: pointer;
+  z-index: 10000;
+}
+
+// disable dragging and text selection for gallery slides
+.gallery-slide {
+  -webkit-user-drag: none;
+  user-select: none;
+  -webkit-user-select: none;
+}

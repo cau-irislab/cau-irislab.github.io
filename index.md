@@ -6,6 +6,8 @@
 layout: default
 ---
 
+{% include poster-popup.html %}
+
 # **Immersive Reality & Integrated Systems Lab**
 
 Welcome to the **Immersive Reality** and **Integrated Systems (IRIS)** Lab at **Chung-Ang University !**
@@ -78,3 +80,10 @@ Our research spans reality modeling and simulation, computational cognition, and
 
 <iframe src="https://www.google.com/maps/embed?pb=!1m5!3m3!1m2!1s0x357ca1d896e73025%3A0xf6614ef31c11e9c1!2z7KSR7JWZ64yA7ZWZ6rWQIOq1kOyImOyXsOq1rOuPmSDrsI8g7LK07Jyh6rSAKDMwNeq0gCk!5e0!3m2!1sko!2skr!4v1784140519634!5m2!1sko!2skr" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
+
+<!-- Popup Closer -->
+<script>
+function closePoster() {
+  document.getElementById('poster-popup').style.display = 'none';
+}
+</script>

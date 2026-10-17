@@ -18,5 +18,16 @@ document.querySelectorAll('.gallery-slider').forEach((slider) => {
 
   next.addEventListener('click', () => {
     showSlide(index + 1);
+  });  
+});
+
+// Disable right-click and image dragging in gallery
+document.querySelectorAll('.gallery-slide').forEach((img) => {
+  img.addEventListener('contextmenu', (e) => {
+    e.preventDefault();
+  });
+
+  img.addEventListener('dragstart', (e) => {
+    e.preventDefault();
   });
 });
