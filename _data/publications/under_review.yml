@@ -1,10 +1,28 @@
 # _data/publications/under_review.yml
 
-# ieee spl
-- title: "Deformation-Aware Mesh Refinement for Robust Automatic Rigging"
+# cvpr
+- title: "Beyond Vertex Coordinates: Rethinking Facial Deformation through Spectral Representation for Speech-Driven 3D Facial Animation"
 
   authors:
-    - name: "Hyun Wook Kim"
+    - name: "Hyung Kyu Kim"    
+    - name: "Hak Gu Kim"
+
+
+# cvpr
+- title: "Guided Text Search: Progressive Language-Guided Disambiguation for Scene Text Segmentation"
+
+  authors:
+    - name: "Ho Jun Kim"
+    - name: "Sunghun Kang"    
+    - name: "Hak Gu Kim"
+
+
+# iclr
+- title: "Uncertainty- and Parallax-Aware Gaussian Splatting for Indoor Object-Centric Reflective Scenes"
+
+  authors:
+    - name: "Ho Jun Kim"
+    - name: "Sunghun Kang"
     - name: "Sanglim Han"
     - name: "Hak Gu Kim"
   
@@ -34,15 +52,6 @@
   authors:
     - name: "Seungjae Lee"
     - name: "Ho Jun Kim"
-    - name: "Hak Gu Kim"
-  
-
-# ieee tcsvt
-- title: "Rethinking Facial Deformation Representation for Speech-Driven 3D Facial Animation"
-
-  authors:
-    - name: "Hyung Kyu Kim"
-    - name: "Byungchan Hwang"
     - name: "Hak Gu Kim"
   
 

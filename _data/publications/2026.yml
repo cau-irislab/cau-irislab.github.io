@@ -1,5 +1,34 @@
 # _data/publications/2026.yml
 
+- index: "J22"
+  title: "Deformation-Aware Mesh Refinement for Robust Automatic Rigging"
+
+  authors:
+    - name: "Hyun Wook Kim"
+    - name: "Sanglim Han"
+    - name: "Hak Gu Kim"
+      
+  publication:
+    venue: "IEEE Signal Processing Letters (SPL)"
+    year: 2026
+    type: "journal"    
+
+  links:
+    arxiv: ""
+    pdf: ""
+    project: ""
+    code: ""    
+
+  highlights:
+
+  keywords:
+    - "3D Vision"    
+
+  media:
+    teaser: ""
+    alt: ""
+
+
 - index: "C38"
   title: "Seeing Speech: Learning Visible Articulatory Dynamics for Speech-Driven 3D Facial Animation"
 
@@ -29,7 +58,7 @@
   keywords:
     - "3D Vision"
     - "Speech Processing"
-    - "Motion Generation"    
+    - "Digital Human"    
 
   media:
     teaser: ""

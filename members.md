@@ -60,7 +60,7 @@ permalink: /members/
         </p>
         <li>
           <strong>Research interests:</strong>
-          3D &amp; 4D Generation, Segmentation, Language Models
+          3D &amp; 4D Generation, Segmentation, Vision-Language Models
         </li>
       </ul>
     </div>
@@ -114,34 +114,7 @@ permalink: /members/
         </p>
         <li>
           <strong>Research interests:</strong>
-          Adversarial Attack, 3D Point Clouds, 3D Motion Retargeting
-        </li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="person-card">
-    <div class="avatar-wrapper">
-      <img class="avatar" src="/assets/images/members/24-2_sjlee_ms.png" alt="Seungjae Lee" />
-    </div>
-    <div>
-      <div class="person-header">
-        <p class="name">Seungjae Lee</p>
-        <a class="person-links" 
-          href="https://seungjaelee-0909.github.io/" 
-          target="_blank" 
-          rel="noopener noreferrer">
-          <img src="{{ '/assets/icons/homepage.svg' | relative_url }}" alt="Homepage">
-        </a>
-      </div>
-      <ul>
-        <li>PhD Student</li>
-        <p class="person-email">
-          <a href="mailto:anton0909@cau.ac.kr">anton0909@cau.ac.kr</a>
-        </p>
-        <li>
-          <strong>Research interests:</strong>
-          Deformable 3D Rendering, Debiasing, Cultural-aware AI
+          Adversarial Attack, Mitigating Hallucination
         </li>
       </ul>
     </div>
@@ -229,7 +202,7 @@ permalink: /members/
         </p>
         <li>
           <strong>Research interests:</strong>
-          Cultural-aware AI, Debiasing, Vision-Language Models
+          Debiasing, Audio-Visual Models
         </li>
       </ul>
     </div>
@@ -256,7 +229,7 @@ permalink: /members/
         </p>
         <li>
           <strong>Research interests:</strong>
-          3D Generative Models, Gaussian Splatting, Cultural Heritage
+          3D Generative Models, Cultural Heritage
         </li>
       </ul>
     </div>
@@ -283,7 +256,7 @@ permalink: /members/
         </p>
         <li>
           <strong>Research interests:</strong>
-          3D Vision, 3D Point Clouds, Depth Map Estimation
+          Image-to-Video Models, Generative Models
         </li>
       </ul>
     </div>
@@ -310,7 +283,7 @@ permalink: /members/
         </p>
         <li>
           <strong>Research interests:</strong>
-          3D Vision, Multi-sensor, Depth Map Estimation
+          Image-to-Video Models, Generative Models
         </li>
       </ul>
     </div>
@@ -323,7 +296,7 @@ permalink: /members/
 # Alumni
 
 - **Seungjae Lee**: M.S. (2024.09 – 2026.08) — Ph.D. Student, GSAIM, Chung-Ang University
-- **San Ah Jeong**: M.S. (2024.03 – 2026.02)
+- **San Ah Jeong**: M.S. (2024.03 – 2026.02) — (주)지오시스템리서치
 - **Jeongjae Yoo**: M.S. (2024.03 – 2026.02)
 - **Kyo Seok Lee**: M.S. (2023.03 – 2025.02) — Ph.D. Student, GSAIM, Chung-Ang University
 - **Hyung Kyu Kim**: M.S. (2023.03 – 2025.02) — Ph.D. Student, GSAIM, Chung-Ang University
