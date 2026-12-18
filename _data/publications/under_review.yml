@@ -17,16 +17,6 @@
     - name: "Hak Gu Kim"
 
 
-# # iclr
-# - title: "Uncertainty- and Parallax-Aware Gaussian Splatting for Indoor Object-Centric Reflective Scenes"
-
-#   authors:
-#     - name: "Ho Jun Kim"
-#     - name: "Sunghun Kang"
-#     - name: "Sanglim Han"
-#     - name: "Hak Gu Kim"
-  
-
 # ieee spl
 - title: "From Speech Content to Speech Motion: Articulatory Representations for Talking Head Generation"
 
@@ -54,11 +44,4 @@
     - name: "Ho Jun Kim"
     - name: "Hak Gu Kim"
   
-
-# ieee tip
-- title: "Language-Guided Scene Text Segmentation via Hierarchical Text Context Reasoning and Implicit Glyph Refinement"
-
-  authors:
-    - name: "Ho Jun Kim"
-    - name: "Hak Gu Kim"
   

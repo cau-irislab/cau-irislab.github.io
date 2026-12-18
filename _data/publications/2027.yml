@@ -1,5 +1,37 @@
 # _data/publications/2027.yml
 
+
+# ieee tip
+- index: "J23"
+- title: "Language-Guided Scene Text Segmentation via Hierarchical Text Context Reasoning and Implicit Glyph Refinement"
+
+  authors:
+    - name: "Ho Jun Kim"
+    - name: "Hak Gu Kim"
+
+  publication:
+    venue: "IEEE Transactions on Image Processing (TIP)"
+    year: 2027
+    type: "journal"    
+
+  links:
+    arxiv: ""
+    pdf: ""
+    project: ""
+    code: ""    
+
+  highlights:
+
+  keywords:
+    - "Vision-Language"
+    - "Scene Understanding"    
+    - "Segmentation"
+
+  media:
+    teaser: ""
+    alt: ""
+
+
 - index: "C39"
   title: "Uncertainty- and Parallax-Aware Gaussian Splatting for Indoor Object-Centric Reflective Scenes"
 
