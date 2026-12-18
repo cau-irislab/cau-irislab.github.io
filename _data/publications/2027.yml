@@ -18,9 +18,14 @@
     arxiv: ""
     pdf: ""
     project: ""
-    code: ""    
+    code: "https://github.com/khojun611/latex-seg"    
 
   highlights:
+    - type: "tier"
+      text: "JCR Top 2.2%"
+
+    - type: "impact-factor"
+      text: "Impact Factor: 15.3"
 
   keywords:
     - "Vision-Language"
@@ -49,7 +54,7 @@
   links:
     arxiv: ""
     pdf: "https://openreview.net/forum?id=6EolaRQIOE"
-    project: ""
+    project: "https://irislab.cau.ac.kr/ICLR2027-Uncertainty_and_Parallax/"
     code: ""    
 
   highlights:
