@@ -1,0 +1,37 @@
+# _data/publications/2027.yml
+
+- index: "C39"
+  title: "Uncertainty- and Parallax-Aware Gaussian Splatting for Indoor Object-Centric Reflective Scenes"
+
+  authors:
+    - name: "Ho Jun Kim"
+    - name: "Sunghun Kang"
+    - name: "Sanglim Han"
+    - name: "Hak Gu Kim"
+      
+  publication:
+    venue: "International Conference on Learning Representations (ICLR)"
+    year: 2027
+    type: "conference"
+
+  links:
+    arxiv: ""
+    pdf: "https://openreview.net/forum?id=6EolaRQIOE"
+    project: ""
+    code: ""    
+
+  highlights:
+    - type: "tier"
+      text: "Top-tier AI Conference"
+
+    - type: "acceptance-rate"
+      text: "Acceptance rate: 24%"
+
+  keywords:
+    - "3D Vision"    
+    - "Neural Rendering"
+    - "Scene Understanding"    
+
+  media:
+    teaser: ""
+    alt: ""

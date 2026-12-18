@@ -17,14 +17,14 @@
     - name: "Hak Gu Kim"
 
 
-# iclr
-- title: "Uncertainty- and Parallax-Aware Gaussian Splatting for Indoor Object-Centric Reflective Scenes"
+# # iclr
+# - title: "Uncertainty- and Parallax-Aware Gaussian Splatting for Indoor Object-Centric Reflective Scenes"
 
-  authors:
-    - name: "Ho Jun Kim"
-    - name: "Sunghun Kang"
-    - name: "Sanglim Han"
-    - name: "Hak Gu Kim"
+#   authors:
+#     - name: "Ho Jun Kim"
+#     - name: "Sunghun Kang"
+#     - name: "Sanglim Han"
+#     - name: "Hak Gu Kim"
   
 
 # ieee spl
