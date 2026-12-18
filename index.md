@@ -82,8 +82,8 @@ Our research spans reality modeling and simulation, computational cognition, and
 
 
 <!-- Popup Closer -->
-<!--<script>
+<script>
 function closePoster() {
   document.getElementById('poster-popup').style.display = 'none';
 }
-</script> -->
+</script>
